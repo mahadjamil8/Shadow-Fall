@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://bvdo7atvju2k4"]
+
+[ext_resource type="Script" uid="uid://divv6r4n2geop" path="res://main_menu.gd" id="1_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://dovfxdjk5j7xr" path="res://Main/menu_background.png" id="2_fu7sn"]
+[ext_resource type="PackedScene" uid="uid://cuw52ljuk22il" path="res://level_1.tscn" id="2_jix8l"]
+[ext_resource type="AudioStream" uid="uid://d31jnetrmfrh" path="res://Audio/the_world_is_ours.wav" id="4_jix8l"]
+
+[node name="MainMenu" type="Control" unique_id=353565868]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7vrkn")
+first_level = ExtResource("2_jix8l")
+
+[node name="Backround" type="TextureRect" parent="." unique_id=1925798832]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_fu7sn")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="GameTitle" type="Label" parent="." unique_id=1378506005]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -229.5
+offset_top = 40.0
+offset_right = 229.5
+offset_bottom = 150.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 80
+text = "Shadow Fall"
+
+[node name="PlayButton" type="Button" parent="." unique_id=1047023359]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -120.0
+offset_top = -24.0
+offset_right = 120.0
+offset_bottom = 36.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 28
+text = "Play Game"
+
+[node name="QuitButton" type="Button" parent="." unique_id=699787951]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -120.0
+offset_top = 56.0
+offset_right = 120.0
+offset_bottom = 116.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 28
+text = "Quit Game"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2103364624]
+stream = ExtResource("4_jix8l")
+volume_db = -12.0
+autoplay = true

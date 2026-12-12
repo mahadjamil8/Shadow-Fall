@@ -1,0 +1,1469 @@
+{
+ "fps": 12,
+ "gif_frame_ms": 80,
+ "coordinates": "pixels from the top-left of a frame; pivot is where the character feet go (or the centre for wall/floor marks)",
+ "hide_show_note": "hide_sprite_on_frame / show_sprite_on_frame are 0-based frame indices inside the named animation",
+ "pack": "Free Pixel Portals & Runes: v1.1 additions",
+ "effects": [
+  {
+   "id": 17,
+   "slug": "starlit_rift",
+   "name": "Starlit Rift",
+   "type": "rift",
+   "colourway": "starlit",
+   "in_free": true,
+   "palette": [
+    "#29264a",
+    "#5a5890",
+    "#a8aad8",
+    "#f7f5ff",
+    "#5ee4ff",
+    "#ff62aa",
+    "#04030a",
+    "#0f0d24",
+    "#1f1b44",
+    "#474c82",
+    "#9aa2d8"
+   ],
+   "hide_show": {
+    "arrive": {
+     "animation": "open",
+     "show_sprite_on_frame": 10
+    },
+    "depart": {
+     "animation": "close",
+     "hide_sprite_on_frame": 1
+    }
+   },
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/17_starlit_rift/32x32",
+     "sheet": "effects/17_starlit_rift/32x32/starlit_rift_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 28,
+      "kind": "feet (bottom tip of the open tear)"
+     },
+     "animations": [
+      {
+       "name": "open",
+       "row": 0,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "idle",
+       "row": 1,
+       "frames": 24,
+       "loop": true,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "close",
+       "row": 2,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/17_starlit_rift/64x64",
+     "sheet": "effects/17_starlit_rift/64x64/starlit_rift_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 56,
+      "kind": "feet (bottom tip of the open tear)"
+     },
+     "animations": [
+      {
+       "name": "open",
+       "row": 0,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "idle",
+       "row": 1,
+       "frames": 24,
+       "loop": true,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "close",
+       "row": 2,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "slug": "abyssal_rift",
+   "name": "Abyssal Rift",
+   "type": "rift",
+   "colourway": "abyssal",
+   "in_free": true,
+   "palette": [
+    "#2a1038",
+    "#6a2a8a",
+    "#c070e0",
+    "#ffe0ff",
+    "#40ffd0",
+    "#ff40a0",
+    "#0e0616",
+    "#180e2b",
+    "#24163f",
+    "#553e85",
+    "#a98edb"
+   ],
+   "hide_show": {
+    "arrive": {
+     "animation": "open",
+     "show_sprite_on_frame": 10
+    },
+    "depart": {
+     "animation": "close",
+     "hide_sprite_on_frame": 1
+    }
+   },
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/18_abyssal_rift/32x32",
+     "sheet": "effects/18_abyssal_rift/32x32/abyssal_rift_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 28,
+      "kind": "feet (bottom tip of the open tear)"
+     },
+     "animations": [
+      {
+       "name": "open",
+       "row": 0,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "idle",
+       "row": 1,
+       "frames": 24,
+       "loop": true,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "close",
+       "row": 2,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/18_abyssal_rift/64x64",
+     "sheet": "effects/18_abyssal_rift/64x64/abyssal_rift_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 56,
+      "kind": "feet (bottom tip of the open tear)"
+     },
+     "animations": [
+      {
+       "name": "open",
+       "row": 0,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "idle",
+       "row": 1,
+       "frames": 24,
+       "loop": true,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "close",
+       "row": 2,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "slug": "ichor_rift",
+   "name": "Ichor Rift",
+   "type": "rift",
+   "colourway": "ichor",
+   "in_free": true,
+   "palette": [
+    "#103028",
+    "#2a7a5a",
+    "#80e0a0",
+    "#f0fff0",
+    "#ffe060",
+    "#a060ff",
+    "#070e12",
+    "#0f1925",
+    "#182437",
+    "#3b5e72",
+    "#90bbc2"
+   ],
+   "hide_show": {
+    "arrive": {
+     "animation": "open",
+     "show_sprite_on_frame": 10
+    },
+    "depart": {
+     "animation": "close",
+     "hide_sprite_on_frame": 1
+    }
+   },
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/19_ichor_rift/32x32",
+     "sheet": "effects/19_ichor_rift/32x32/ichor_rift_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 28,
+      "kind": "feet (bottom tip of the open tear)"
+     },
+     "animations": [
+      {
+       "name": "open",
+       "row": 0,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "idle",
+       "row": 1,
+       "frames": 24,
+       "loop": true,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "close",
+       "row": 2,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/19_ichor_rift/64x64",
+     "sheet": "effects/19_ichor_rift/64x64/ichor_rift_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 56,
+      "kind": "feet (bottom tip of the open tear)"
+     },
+     "animations": [
+      {
+       "name": "open",
+       "row": 0,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "idle",
+       "row": 1,
+       "frames": 24,
+       "loop": true,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "close",
+       "row": 2,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "slug": "solar_rift",
+   "name": "Solar Rift",
+   "type": "rift",
+   "colourway": "solar",
+   "in_free": true,
+   "palette": [
+    "#3a2008",
+    "#a06018",
+    "#f0c050",
+    "#fffbe0",
+    "#ff6040",
+    "#60c0ff",
+    "#120a0a",
+    "#1e141a",
+    "#2b1d29",
+    "#6b5458",
+    "#bcaea2"
+   ],
+   "hide_show": {
+    "arrive": {
+     "animation": "open",
+     "show_sprite_on_frame": 10
+    },
+    "depart": {
+     "animation": "close",
+     "hide_sprite_on_frame": 1
+    }
+   },
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/20_solar_rift/32x32",
+     "sheet": "effects/20_solar_rift/32x32/solar_rift_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 28,
+      "kind": "feet (bottom tip of the open tear)"
+     },
+     "animations": [
+      {
+       "name": "open",
+       "row": 0,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "idle",
+       "row": 1,
+       "frames": 24,
+       "loop": true,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "close",
+       "row": 2,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/20_solar_rift/64x64",
+     "sheet": "effects/20_solar_rift/64x64/solar_rift_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 56,
+      "kind": "feet (bottom tip of the open tear)"
+     },
+     "animations": [
+      {
+       "name": "open",
+       "row": 0,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "idle",
+       "row": 1,
+       "frames": 24,
+       "loop": true,
+       "fps": 12,
+       "next": "idle"
+      },
+      {
+       "name": "close",
+       "row": 2,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "slug": "prism_blink",
+   "name": "Prism Blink Out and In",
+   "type": "blink",
+   "colourway": "prism",
+   "in_free": true,
+   "palette": [
+    "#1c1640",
+    "#3a5ad0",
+    "#40d8ff",
+    "#ff80e0",
+    "#ffffff"
+   ],
+   "hide_show": {
+    "blink_out": {
+     "animation": "blink_out",
+     "hide_sprite_on_frame": 4
+    },
+    "blink_in": {
+     "animation": "blink_in",
+     "show_sprite_on_frame": 7
+    }
+   },
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/21_prism_blink/32x32",
+     "sheet": "effects/21_prism_blink/32x32/prism_blink_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 28,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "blink_out",
+       "row": 0,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      },
+      {
+       "name": "blink_in",
+       "row": 1,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/21_prism_blink/64x64",
+     "sheet": "effects/21_prism_blink/64x64/prism_blink_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 57,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "blink_out",
+       "row": 0,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      },
+      {
+       "name": "blink_in",
+       "row": 1,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "slug": "ghost_blink",
+   "name": "Ghost Blink Out and In",
+   "type": "blink",
+   "colourway": "ghost",
+   "in_free": true,
+   "palette": [
+    "#1a2230",
+    "#3e5060",
+    "#8aa4b8",
+    "#d0e4f0",
+    "#ffffff"
+   ],
+   "hide_show": {
+    "blink_out": {
+     "animation": "blink_out",
+     "hide_sprite_on_frame": 4
+    },
+    "blink_in": {
+     "animation": "blink_in",
+     "show_sprite_on_frame": 7
+    }
+   },
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/22_ghost_blink/32x32",
+     "sheet": "effects/22_ghost_blink/32x32/ghost_blink_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 28,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "blink_out",
+       "row": 0,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      },
+      {
+       "name": "blink_in",
+       "row": 1,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/22_ghost_blink/64x64",
+     "sheet": "effects/22_ghost_blink/64x64/ghost_blink_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 57,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "blink_out",
+       "row": 0,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      },
+      {
+       "name": "blink_in",
+       "row": 1,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "slug": "gilded_blink",
+   "name": "Gilded Blink Out and In",
+   "type": "blink",
+   "colourway": "gilded",
+   "in_free": true,
+   "palette": [
+    "#2a1a08",
+    "#8a5a10",
+    "#e0a020",
+    "#fff080",
+    "#fffff0"
+   ],
+   "hide_show": {
+    "blink_out": {
+     "animation": "blink_out",
+     "hide_sprite_on_frame": 4
+    },
+    "blink_in": {
+     "animation": "blink_in",
+     "show_sprite_on_frame": 7
+    }
+   },
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/23_gilded_blink/32x32",
+     "sheet": "effects/23_gilded_blink/32x32/gilded_blink_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 28,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "blink_out",
+       "row": 0,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      },
+      {
+       "name": "blink_in",
+       "row": 1,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/23_gilded_blink/64x64",
+     "sheet": "effects/23_gilded_blink/64x64/gilded_blink_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 57,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "blink_out",
+       "row": 0,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      },
+      {
+       "name": "blink_in",
+       "row": 1,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "slug": "hex_blink",
+   "name": "Hex Blink Out and In",
+   "type": "blink",
+   "colourway": "hex",
+   "in_free": true,
+   "palette": [
+    "#1a0a20",
+    "#4a1a6a",
+    "#40c060",
+    "#b0ff80",
+    "#f8fff0"
+   ],
+   "hide_show": {
+    "blink_out": {
+     "animation": "blink_out",
+     "hide_sprite_on_frame": 4
+    },
+    "blink_in": {
+     "animation": "blink_in",
+     "show_sprite_on_frame": 7
+    }
+   },
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/24_hex_blink/32x32",
+     "sheet": "effects/24_hex_blink/32x32/hex_blink_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 28,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "blink_out",
+       "row": 0,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      },
+      {
+       "name": "blink_in",
+       "row": 1,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/24_hex_blink/64x64",
+     "sheet": "effects/24_hex_blink/64x64/hex_blink_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 57,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "blink_out",
+       "row": 0,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      },
+      {
+       "name": "blink_in",
+       "row": 1,
+       "frames": 12,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "slug": "moss_shrine_checkpoint",
+   "name": "Moss Shrine Checkpoint Beacon",
+   "type": "checkpoint",
+   "colourway": "moss_shrine",
+   "in_free": true,
+   "palette": [
+    "#1e2a1e",
+    "#3e5040",
+    "#6a7e64",
+    "#a8f060",
+    "#f4ffd0"
+   ],
+   "hide_show": {},
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/25_moss_shrine_checkpoint/32x32",
+     "sheet": "effects/25_moss_shrine_checkpoint/32x32/moss_shrine_checkpoint_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 29,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "off",
+       "row": 0,
+       "frames": 8,
+       "loop": true,
+       "fps": 12,
+       "next": "off"
+      },
+      {
+       "name": "activate",
+       "row": 1,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "on"
+      },
+      {
+       "name": "on",
+       "row": 2,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "on"
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/25_moss_shrine_checkpoint/64x64",
+     "sheet": "effects/25_moss_shrine_checkpoint/64x64/moss_shrine_checkpoint_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 59,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "off",
+       "row": 0,
+       "frames": 8,
+       "loop": true,
+       "fps": 12,
+       "next": "off"
+      },
+      {
+       "name": "activate",
+       "row": 1,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "on"
+      },
+      {
+       "name": "on",
+       "row": 2,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "on"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "slug": "obsidian_checkpoint",
+   "name": "Obsidian Checkpoint Beacon",
+   "type": "checkpoint",
+   "colourway": "obsidian",
+   "in_free": true,
+   "palette": [
+    "#120c18",
+    "#2a2236",
+    "#4a4060",
+    "#ff50c8",
+    "#ffe0f8"
+   ],
+   "hide_show": {},
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/26_obsidian_checkpoint/32x32",
+     "sheet": "effects/26_obsidian_checkpoint/32x32/obsidian_checkpoint_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 29,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "off",
+       "row": 0,
+       "frames": 8,
+       "loop": true,
+       "fps": 12,
+       "next": "off"
+      },
+      {
+       "name": "activate",
+       "row": 1,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "on"
+      },
+      {
+       "name": "on",
+       "row": 2,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "on"
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/26_obsidian_checkpoint/64x64",
+     "sheet": "effects/26_obsidian_checkpoint/64x64/obsidian_checkpoint_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 59,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "off",
+       "row": 0,
+       "frames": 8,
+       "loop": true,
+       "fps": 12,
+       "next": "off"
+      },
+      {
+       "name": "activate",
+       "row": 1,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "on"
+      },
+      {
+       "name": "on",
+       "row": 2,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "on"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "slug": "sandstone_checkpoint",
+   "name": "Sandstone Checkpoint Beacon",
+   "type": "checkpoint",
+   "colourway": "sandstone",
+   "in_free": true,
+   "palette": [
+    "#3a2a1a",
+    "#7a6040",
+    "#b89a6a",
+    "#50e0ff",
+    "#e8ffff"
+   ],
+   "hide_show": {},
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/27_sandstone_checkpoint/32x32",
+     "sheet": "effects/27_sandstone_checkpoint/32x32/sandstone_checkpoint_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 29,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "off",
+       "row": 0,
+       "frames": 8,
+       "loop": true,
+       "fps": 12,
+       "next": "off"
+      },
+      {
+       "name": "activate",
+       "row": 1,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "on"
+      },
+      {
+       "name": "on",
+       "row": 2,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "on"
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/27_sandstone_checkpoint/64x64",
+     "sheet": "effects/27_sandstone_checkpoint/64x64/sandstone_checkpoint_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 59,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "off",
+       "row": 0,
+       "frames": 8,
+       "loop": true,
+       "fps": 12,
+       "next": "off"
+      },
+      {
+       "name": "activate",
+       "row": 1,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "on"
+      },
+      {
+       "name": "on",
+       "row": 2,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "on"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "slug": "frost_cairn_checkpoint",
+   "name": "Frost Cairn Checkpoint Beacon",
+   "type": "checkpoint",
+   "colourway": "frost_cairn",
+   "in_free": true,
+   "palette": [
+    "#1a2434",
+    "#3a4a64",
+    "#6a809c",
+    "#b8f0ff",
+    "#ffffff"
+   ],
+   "hide_show": {},
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/28_frost_cairn_checkpoint/32x32",
+     "sheet": "effects/28_frost_cairn_checkpoint/32x32/frost_cairn_checkpoint_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 29,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "off",
+       "row": 0,
+       "frames": 8,
+       "loop": true,
+       "fps": 12,
+       "next": "off"
+      },
+      {
+       "name": "activate",
+       "row": 1,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "on"
+      },
+      {
+       "name": "on",
+       "row": 2,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "on"
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/28_frost_cairn_checkpoint/64x64",
+     "sheet": "effects/28_frost_cairn_checkpoint/64x64/frost_cairn_checkpoint_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 59,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "off",
+       "row": 0,
+       "frames": 8,
+       "loop": true,
+       "fps": 12,
+       "next": "off"
+      },
+      {
+       "name": "activate",
+       "row": 1,
+       "frames": 14,
+       "loop": false,
+       "fps": 12,
+       "next": "on"
+      },
+      {
+       "name": "on",
+       "row": 2,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "on"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "slug": "danger_spawn",
+   "name": "Danger Spawn Warning and Pop",
+   "type": "spawn",
+   "colourway": "danger",
+   "in_free": true,
+   "palette": [
+    "#3a0a0a",
+    "#a01818",
+    "#ff4020",
+    "#ffb030",
+    "#fff0c0"
+   ],
+   "hide_show": {
+    "spawn": {
+     "animation": "pop",
+     "show_sprite_on_frame": 2
+    }
+   },
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/29_danger_spawn/32x32",
+     "sheet": "effects/29_danger_spawn/32x32/danger_spawn_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 28,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "warning",
+       "row": 0,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "warning (then play pop)"
+      },
+      {
+       "name": "pop",
+       "row": 1,
+       "frames": 10,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/29_danger_spawn/64x64",
+     "sheet": "effects/29_danger_spawn/64x64/danger_spawn_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 56,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "warning",
+       "row": 0,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "warning (then play pop)"
+      },
+      {
+       "name": "pop",
+       "row": 1,
+       "frames": 10,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "slug": "toxic_spawn",
+   "name": "Toxic Spawn Warning and Pop",
+   "type": "spawn",
+   "colourway": "toxic",
+   "in_free": true,
+   "palette": [
+    "#0e2010",
+    "#2a6a20",
+    "#60d030",
+    "#d0ff50",
+    "#f8ffe0"
+   ],
+   "hide_show": {
+    "spawn": {
+     "animation": "pop",
+     "show_sprite_on_frame": 2
+    }
+   },
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/30_toxic_spawn/32x32",
+     "sheet": "effects/30_toxic_spawn/32x32/toxic_spawn_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 28,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "warning",
+       "row": 0,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "warning (then play pop)"
+      },
+      {
+       "name": "pop",
+       "row": 1,
+       "frames": 10,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/30_toxic_spawn/64x64",
+     "sheet": "effects/30_toxic_spawn/64x64/toxic_spawn_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 56,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "warning",
+       "row": 0,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "warning (then play pop)"
+      },
+      {
+       "name": "pop",
+       "row": 1,
+       "frames": 10,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "slug": "hexed_spawn",
+   "name": "Hexed Spawn Warning and Pop",
+   "type": "spawn",
+   "colourway": "hexed",
+   "in_free": true,
+   "palette": [
+    "#1a0a30",
+    "#5020a0",
+    "#a050ff",
+    "#ff80ff",
+    "#fff0ff"
+   ],
+   "hide_show": {
+    "spawn": {
+     "animation": "pop",
+     "show_sprite_on_frame": 2
+    }
+   },
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/31_hexed_spawn/32x32",
+     "sheet": "effects/31_hexed_spawn/32x32/hexed_spawn_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 28,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "warning",
+       "row": 0,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "warning (then play pop)"
+      },
+      {
+       "name": "pop",
+       "row": 1,
+       "frames": 10,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/31_hexed_spawn/64x64",
+     "sheet": "effects/31_hexed_spawn/64x64/hexed_spawn_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 56,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "warning",
+       "row": 0,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "warning (then play pop)"
+      },
+      {
+       "name": "pop",
+       "row": 1,
+       "frames": 10,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "slug": "frostbite_spawn",
+   "name": "Frostbite Spawn Warning and Pop",
+   "type": "spawn",
+   "colourway": "frostbite",
+   "in_free": true,
+   "palette": [
+    "#0a1a30",
+    "#2050a0",
+    "#40a0ff",
+    "#a0f0ff",
+    "#ffffff"
+   ],
+   "hide_show": {
+    "spawn": {
+     "animation": "pop",
+     "show_sprite_on_frame": 2
+    }
+   },
+   "sizes": [
+    {
+     "w": 32,
+     "h": 32,
+     "dir": "effects/32_frostbite_spawn/32x32",
+     "sheet": "effects/32_frostbite_spawn/32x32/frostbite_spawn_32x32_sheet.png",
+     "pivot": {
+      "x": 16,
+      "y": 28,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "warning",
+       "row": 0,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "warning (then play pop)"
+      },
+      {
+       "name": "pop",
+       "row": 1,
+       "frames": 10,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    },
+    {
+     "w": 64,
+     "h": 64,
+     "dir": "effects/32_frostbite_spawn/64x64",
+     "sheet": "effects/32_frostbite_spawn/64x64/frostbite_spawn_64x64_sheet.png",
+     "pivot": {
+      "x": 32,
+      "y": 56,
+      "kind": "feet (ground line)"
+     },
+     "animations": [
+      {
+       "name": "warning",
+       "row": 0,
+       "frames": 12,
+       "loop": true,
+       "fps": 12,
+       "next": "warning (then play pop)"
+      },
+      {
+       "name": "pop",
+       "row": 1,
+       "frames": 10,
+       "loop": false,
+       "fps": 12,
+       "next": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

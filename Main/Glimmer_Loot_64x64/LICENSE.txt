@@ -1,0 +1,73 @@
+Glimmer Loot - Free Animated Pixel Art Pack 64x64
+LICENSE
+Copyright (c) 2026 AssetStash. All rights not expressly granted below are reserved.
+
+========================================================================
+ENGLISH
+========================================================================
+
+This pack is free. You may download it and use it under these terms.
+
+1. YOU MAY
+   a) use the sprites, frames, sprite sheets and other files in this pack
+      (the "Assets") in an unlimited number of personal and commercial
+      projects: video games, apps, prototypes, game jam entries, videos,
+      streams, trailers and promotional material for those projects;
+   b) modify, recolour, resize, cut, combine and re-time the Assets;
+   c) sell and distribute your projects that contain the Assets, as long as
+      the Assets are an integrated part of the project (for example packed
+      inside the game build).
+
+2. YOU MAY NOT
+   a) sell, resell, share, sublicense or give away the Assets themselves,
+      original or modified, on their own or as part of another asset pack,
+      template, tileset, icon collection or asset marketplace;
+   b) re-upload the pack or its files for separate download. Link to the
+      original itch.io page instead. If your project's source code is public,
+      keep this license next to the Assets;
+   c) claim the Assets as your own original artwork;
+   d) use the Assets in logos or trademarks;
+   e) use the Assets as, or to create, NFTs or other crypto tokens;
+   f) use the Assets to train, fine-tune or test AI / machine-learning models.
+
+3. CREDIT
+   Credit is not required, but it is appreciated: "Art: AssetStash".
+
+4. NO WARRANTY
+   The Assets are provided "as is", without warranty of any kind.
+
+========================================================================
+POLSKI
+========================================================================
+
+Ta paczka jest darmowa. Możesz ją pobrać i używać na poniższych zasadach.
+
+1. MOŻESZ
+   a) używać sprite'ów, klatek, sprite sheetów i innych plików z paczki
+      ("Assety") w dowolnej liczbie projektów prywatnych i komercyjnych:
+      grach, aplikacjach, prototypach, grach z game jamów, filmach,
+      streamach, trailerach i materiałach promocyjnych tych projektów;
+   b) modyfikować, przekolorowywać, skalować, wycinać, łączyć Assety
+      i zmieniać tempo animacji;
+   c) sprzedawać i rozpowszechniać swoje projekty zawierające Assety, jeśli
+      Assety są ich wbudowaną częścią (np. spakowane w buildzie gry).
+
+2. NIE MOŻESZ
+   a) sprzedawać, odsprzedawać, udostępniać, sublicencjonować ani rozdawać
+      samych Assetów, oryginalnych lub zmienionych, osobno ani jako części
+      innej paczki assetów, szablonu, tilesetu, zestawu ikon czy sklepu;
+   b) wrzucać paczki ani jej plików do osobnego pobrania. Zamiast tego podaj
+      link do oryginalnej strony na itch.io. Jeśli kod Twojego projektu jest
+      publiczny, trzymaj tę licencję obok Assetów;
+   c) podawać Assetów jako własnej oryginalnej grafiki;
+   d) używać Assetów w logo ani znakach towarowych;
+   e) używać Assetów jako NFT ani innych tokenów kryptowalutowych, ani do
+      ich tworzenia;
+   f) używać Assetów do trenowania, dostrajania ani testowania modeli AI /
+      uczenia maszynowego.
+
+3. PODANIE AUTORA
+   Nie jest wymagane, ale mile widziane: "Grafika: AssetStash".
+
+4. BRAK GWARANCJI
+   Assety są udostępniane w stanie "takim, jakie są", bez żadnej gwarancji.

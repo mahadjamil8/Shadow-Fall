@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://blxgneo0uah4n"]
+
+[ext_resource type="Script" uid="uid://mxxew16wk2li" path="res://falling_spike.gd" id="1_7qr2s"]
+[ext_resource type="Texture2D" uid="uid://bmu6x3u7a38dd" path="res://Main/Pixel_Platformer_Underground_Cave_and_Crystal_Tileset_v1.0/PNG/x4/hazards/spikes_down.png" id="1_unq0v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7qr2s"]
+size = Vector2(47, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yyvib"]
+size = Vector2(64, 83)
+
+[node name="FallingSpike" type="Area2D" unique_id=1168441433]
+collision_layer = 0
+collision_mask = 4
+script = ExtResource("1_7qr2s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1504818402]
+position = Vector2(98.5, 44)
+scale = Vector2(0.734375, 0.5)
+texture = ExtResource("1_unq0v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=321906973]
+position = Vector2(98.5, 42)
+shape = SubResource("RectangleShape2D_7qr2s")
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=1459000586]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=677274311]
+position = Vector2(98.5, 106.5)
+shape = SubResource("RectangleShape2D_yyvib")

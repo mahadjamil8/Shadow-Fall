@@ -1,0 +1,19 @@
+FREE PIXEL PORTALS & RUNES - v1.1 ADDITIONS
+16 new effects: 4 types x 4 colourways, 12 fps (GIFs 80 ms). Append to CATALOG.txt.
+
+17  Starlit Rift                       open 14 (once), idle 24 (loop), close 14 (once)   32 and 64 px
+18  Abyssal Rift                       open 14 (once), idle 24 (loop), close 14 (once)   32 and 64 px
+19  Ichor Rift                         open 14 (once), idle 24 (loop), close 14 (once)   32 and 64 px
+20  Solar Rift                         open 14 (once), idle 24 (loop), close 14 (once)   32 and 64 px
+21  Prism Blink Out and In             blink_out 12 (once), blink_in 12 (once)   32 and 64 px
+22  Ghost Blink Out and In             blink_out 12 (once), blink_in 12 (once)   32 and 64 px
+23  Gilded Blink Out and In            blink_out 12 (once), blink_in 12 (once)   32 and 64 px
+24  Hex Blink Out and In               blink_out 12 (once), blink_in 12 (once)   32 and 64 px
+25  Moss Shrine Checkpoint Beacon      off 8 (loop), activate 14 (once), on 12 (loop)   32 and 64 px
+26  Obsidian Checkpoint Beacon         off 8 (loop), activate 14 (once), on 12 (loop)   32 and 64 px
+27  Sandstone Checkpoint Beacon        off 8 (loop), activate 14 (once), on 12 (loop)   32 and 64 px
+28  Frost Cairn Checkpoint Beacon      off 8 (loop), activate 14 (once), on 12 (loop)   32 and 64 px
+29  Danger Spawn Warning and Pop       warning 12 (loop), pop 10 (once)   32 and 64 px
+30  Toxic Spawn Warning and Pop        warning 12 (loop), pop 10 (once)   32 and 64 px
+31  Hexed Spawn Warning and Pop        warning 12 (loop), pop 10 (once)   32 and 64 px
+32  Frostbite Spawn Warning and Pop    warning 12 (loop), pop 10 (once)   32 and 64 px

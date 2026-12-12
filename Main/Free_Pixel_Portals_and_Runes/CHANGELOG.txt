@@ -1,0 +1,4 @@
+1.1.0 (November 2026)
+  Added the effects listed in CATALOG_UPGRADE.txt. Existing art files unchanged.
+  README.txt: opening, totals, contact sheet and colour lines updated to v1.1, plus a pointer to README_UPGRADE.txt.
+  Added contact_sheet_v1.1.png and totals in README_UPGRADE.txt.
